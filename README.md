@@ -83,11 +83,34 @@ Everything profiled for Govee is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Govee Webhooks](https://apis.io/asyncapis/govee/govee-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Govee Agentic Access](https://apis.io/agentic-access/govee/govee-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CommandResponse](https://apis.io/schemas/govee/govee-command-response/)
+- [DeviceControlRequest](https://apis.io/schemas/govee/govee-device-control-request/)
+- [DeviceListResponse](https://apis.io/schemas/govee/govee-device-list-response/)
+- [DeviceStateRequest](https://apis.io/schemas/govee/govee-device-state-request/)
+- [DeviceStateResponse](https://apis.io/schemas/govee/govee-device-state-response/)
+- [ScenesResponse](https://apis.io/schemas/govee/govee-scenes-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Govee Context](https://apis.io/jsonld/govee/govee-context/)
 
 #### Collections (5)
 
@@ -98,6 +121,21 @@ Postman and Open Collection request collections.
 - [Govee Developer Device Control Device State API](https://apis.io/collections/govee/open-govee-device-state-api/)
 - [Govee Developer Device Control Devices API](https://apis.io/collections/govee/open-govee-devices-api/)
 - [Govee Developer Device Control Scenes API](https://apis.io/collections/govee/open-govee-scenes-api/)
+
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Govee Device Control Api Phrasing Overlay](https://apis.io/overlays/govee/govee-device-control-api-phrasing-overlay/)
+- [Govee Device State Api Phrasing Overlay](https://apis.io/overlays/govee/govee-device-state-api-phrasing-overlay/)
+- [Govee Devices Api Phrasing Overlay](https://apis.io/overlays/govee/govee-devices-api-phrasing-overlay/)
+- [Govee Scenes Api Phrasing Overlay](https://apis.io/overlays/govee/govee-scenes-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Govee API Rules](https://apis.io/rules/govee/govee-rules/)
 
 #### Security (2)
 
@@ -128,25 +166,28 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.govee.com)
+- [Website](https://us.govee.com)
 - [Documentation](https://developer.govee.com/)
 - [Blog](https://us.govee.com/blogs)
+- [Security](https://security.govee.com/security/policy)
+- [Terms of service](https://us.govee.com/policies/terms-of-service)
+- [Privacy policy](https://us.govee.com/policies/privacy-policy)
 - [GitHub](https://github.com/Govee-API)
 
 ## API Evangelist rating
 
-**Kin Score 26.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 51.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 27.4 |
-| Access clarity | 5.3 |
+| Contract quality | 61.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
+| Developer ergonomics | 32.1 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 28.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,8 +197,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -169,8 +210,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/govee/](https://apis.io/providers/govee/).
 
