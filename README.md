@@ -168,6 +168,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://us.govee.com)
 - [Documentation](https://developer.govee.com/)
+- [API reference](https://developer.govee.com/reference)
+- [Support](https://us.govee.com/contact)
 - [Blog](https://us.govee.com/blogs)
 - [Security](https://security.govee.com/security/policy)
 - [Terms of service](https://us.govee.com/policies/terms-of-service)
